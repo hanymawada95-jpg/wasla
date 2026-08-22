@@ -1,0 +1,1 @@
+<?php require "config.php"; header("Location: ".(!empty($_SESSION["user"])?"dashboard.php":"login.php"));

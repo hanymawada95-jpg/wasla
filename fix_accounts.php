@@ -1,0 +1,4 @@
+<?php
+require "config.php";
+session_destroy();
+?><!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><style>body{font-family:Arial;background:#f4fbfd;padding:40px}.box{max-width:650px;margin:auto;background:#fff;padding:30px;border-radius:20px}a{display:inline-block;background:#18a8c2;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none}</style><div class="box"><h2>تم تجهيز الحسابات بنجاح ✅</h2><p>المدير: <b>admin</b> / <b>admin123</b></p><p>المسوّقة: <b>sara</b> / <b>123456</b></p><p>المندوب: <b>ahmed</b> / <b>123456</b></p><a href="login.php">الدخول</a></div></html>
